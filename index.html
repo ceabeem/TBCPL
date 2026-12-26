@@ -2,629 +2,706 @@
 <html lang="en">
 
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>TheBestCouchPotatoList</title>
-   <meta name="description" content="Free Media for all! ">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <title>TheBestCouchPotatoList</title>
+    <meta name="description" content="Free Media for all! ">
 
-   <!-- Open Graph Meta Tags -->
-   <meta property="og:url" content="https://n3rdmade.github.io/tbcpl/">
-   <meta property="og:type" content="website">
-   <meta property="og:title" content="TheBestCouchPotatoList">
-   <meta property="og:description" content="Free Media for all! ">
-   <meta property="og:image" content="https://i.imghippo.com/files/G6RAv1725139805.png">
-   <meta property="og:image:width" content="800">
-   <meta property="og:image:height" content="420">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:url" content="https://tbcpl.lol">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TheBestCouchPotatoList">
+    <meta property="og:description" content="Free Media for all! ">
+    <meta property="og:image" content="https://tbcpl.lol/banner.png">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="420">
 
-   <!-- Twitter Meta Tags -->
-   <meta name="twitter:card" content="summary_large_image">
-   <meta property="twitter:domain" content="n3rdmade.github.io">
-   <meta property="twitter:url" content="https://n3rdmade.github.io/tbcpl/">
-   <meta name="twitter:title" content="TheBestCouchPotatoList">
-   <meta name="twitter:description" content="Free Media for all! ">
-   <meta name="twitter:image" content="https://i.imghippo.com/files/G6RAv1725139805.png">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="tbcpl.lol">
+    <meta property="twitter:url" content="https://tbcpl.lol">
+    <meta name="twitter:title" content="TheBestCouchPotatoList">
+    <meta name="twitter:description" content="Free Media for all! ">
+    <meta name="twitter:image" content="https://tbcpl.lol/banner.png">
 
-   <!-- Meta Tags Generated via https://opengraph.dev -->
+    <!-- Favicon -->
+    <link rel="icon" href="https://tbcpl.lol/logo.png" type="image/png">
+    <link rel="shortcut icon" href="https://tbcpl.lol/logo.png" type="image/png">
+    <link rel="preload" href="./fonts/ClashDisplay-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="./flash/minimal.css">
+    <link rel="stylesheet" href="./themes.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    </style>
 
-   <!-- Favicon -->
-   <link rel="icon" href="https://i.imghippo.com/files/eargy1723286691.png" type="image/png">
-   <link rel="shortcut icon" href="https://i.imghippo.com/files/eargy1723286691.png" type="image/png">
-
-   <link rel="stylesheet" href="Halloween-24.css">
-
-   <style>
-      /* HallowMoji Halloween-themed styling */
-      
-      .hallowmoji {
-         color: #fff;
-         font-size: 45px;
-         font-family: Arial, sans-serif;
-         text-shadow: 0 0 5px #000;
-      }
-
-      .hallowmoji,
-      .hallowmoji .inner {
-         animation-iteration-count: infinite;
-         animation-play-state: running;
-      }
-
-      @keyframes hallowmojis-fall {
-         0% {
-            transform: translateY(0);
-         }
-
-         100% {
-            transform: translateY(110vh);
-         }
-      }
-
-      @keyframes hallowmojis-shake {
-
-         0%,
-         100% {
-            transform: translateX(0);
-         }
-
-         50% {
-            transform: translateX(80px);
-         }
-      }
-
-      .hallowmoji {
-         position: fixed;
-         top: -30%;
-         z-index: 9999;
-         -webkit-user-select: none;
-         user-select: none;
-         cursor: default;
-         animation-name: hallowmojis-shake;
-         animation-duration: 3s;
-         animation-timing-function: ease-in-out;
-      }
-
-.hallowmoji .inner {
-  animation-duration: 10s;
-  animation-name: hallowmojis-fall;
-  animation-timing-function: linear;
-}
-
-.hallowmoji:nth-of-type(1) { left: 1%; animation-delay: 0s; }
-.hallowmoji:nth-of-type(1) .inner { animation-delay: 0s; }
-
-.hallowmoji:nth-of-type(2) { left: 10%; animation-delay: 1s; }
-.hallowmoji:nth-of-type(2) .inner { animation-delay: 1s; }
-
-.hallowmoji:nth-of-type(3) { left: 20%; animation-delay: 0.5s; }
-.hallowmoji:nth-of-type(3) .inner { animation-delay: 6s; }
-
-.hallowmoji:nth-of-type(4) { left: 30%; animation-delay: 2s; }
-.hallowmoji:nth-of-type(4) .inner { animation-delay: 4s; }
-
-.hallowmoji:nth-of-type(5) { left: 40%; animation-delay: 2s; }
-.hallowmoji:nth-of-type(5) .inner { animation-delay: 2s; }
-
-.hallowmoji:nth-of-type(6) { left: 50%; animation-delay: 3s; }
-.hallowmoji:nth-of-type(6) .inner { animation-delay: 8s; }
-
-.hallowmoji:nth-of-type(7) { left: 60%; animation-delay: 2s; }
-.hallowmoji:nth-of-type(7) .inner { animation-delay: 1s; }
-
-.hallowmoji:nth-of-type(8) { left: 70%; animation-delay: 1s; }
-.hallowmoji:nth-of-type(8) .inner { animation-delay: 2.5s; }
-
-.hallowmoji:nth-of-type(9) { left: 80%; animation-delay: 0s; }
-.hallowmoji:nth-of-type(9) .inner { animation-delay: 3.5s; }
-
-.hallowmoji:nth-of-type(10) { left: 90%; animation-delay: 1.5s; }
-.hallowmoji:nth-of-type(10) .inner { animation-delay: 3s; }
-
-.hallowmoji:nth-of-type(11) { left: 25%; animation-delay: 0.5s; }
-.hallowmoji:nth-of-type(11) .inner { animation-delay: 5s; }
-
-.hallowmoji:nth-of-type(12) { left: 75%; animation-delay: 2.8s; }
-.hallowmoji:nth-of-type(12) .inner { animation-delay: 7s; }
-
-.hallowmoji:nth-of-type(13) { left: 5%; animation-delay: 1.2s; }
-.hallowmoji:nth-of-type(13) .inner { animation-delay: 2.2s; }
-
-.hallowmoji:nth-of-type(14) { left: 15%; animation-delay: 1.8s; }
-.hallowmoji:nth-of-type(14) .inner { animation-delay: 4s; }
-
-.hallowmoji:nth-of-type(15) { left: 35%; animation-delay: 0.8s; }
-.hallowmoji:nth-of-type(15) .inner { animation-delay: 6.5s; }
-
-.hallowmoji:nth-of-type(16) { left: 45%; animation-delay: 2.5s; }
-.hallowmoji:nth-of-type(16) .inner { animation-delay: 4.2s; }
-
-.hallowmoji:nth-of-type(17) { left: 55%; animation-delay: 1s; }
-.hallowmoji:nth-of-type(17) .inner { animation-delay: 3.8s; }
-
-.hallowmoji:nth-of-type(18) { left: 65%; animation-delay: 2.2s; }
-.hallowmoji:nth-of-type(18) .inner { animation-delay: 5.5s; }
-
-.hallowmoji:nth-of-type(19) { left: 85%; animation-delay: 0.9s; }
-.hallowmoji:nth-of-type(19) .inner { animation-delay: 6s; }
-
-.hallowmoji:nth-of-type(20) { left: 95%; animation-delay: 3s; }
-.hallowmoji:nth-of-type(20) .inner { animation-delay: 8s; }
-
-.hallowmoji:nth-of-type(21) { left: 15%; animation-delay: 1s; }
-.hallowmoji:nth-of-type(21) .inner { animation-delay: 0.8s; }
-
-.hallowmoji:nth-of-type(22) { left: 25%; animation-delay: 2s; }
-.hallowmoji:nth-of-type(22) .inner { animation-delay: 2s; }
-
-.hallowmoji:nth-of-type(23) { left: 35%; animation-delay: 1.5s; }
-.hallowmoji:nth-of-type(23) .inner { animation-delay: 3.5s; }
-
-.hallowmoji:nth-of-type(24) { left: 45%; animation-delay: 0.5s; }
-.hallowmoji:nth-of-type(24) .inner { animation-delay: 4.5s; }
-
-.hallowmoji:nth-of-type(25) { left: 55%; animation-delay: 1.7s; }
-.hallowmoji:nth-of-type(25) .inner { animation-delay: 5s; }
-
-.hallowmoji:nth-of-type(26) { left: 65%; animation-delay: 2.5s; }
-.hallowmoji:nth-of-type(26) .inner { animation-delay: 6.5s; }
-
-.hallowmoji:nth-of-type(27) { left: 75%; animation-delay: 0.8s; }
-.hallowmoji:nth-of-type(27) .inner { animation-delay: 7.2s; }
-
-.hallowmoji:nth-of-type(28) { left: 85%; animation-delay: 1.6s; }
-.hallowmoji:nth-of-type(28) .inner { animation-delay: 4.2s; }
-
-.hallowmoji:nth-of-type(29) { left: 5%; animation-delay: 2.4s; }
-.hallowmoji:nth-of-type(29) .inner { animation-delay: 2.8s; }
-
-.hallowmoji:nth-of-type(30) { left: 10%; animation-delay: 3s; }
-.hallowmoji:nth-of-type(30) .inner { animation-delay: 5.5s; }
-
-   </style>
 </head>
+<style>
+    .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* Ensures it's on top */
+        }
+        .popup-content {
+            position: relative;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            z-index: 10000; 
+        }
+        .popup img {
+            width: 200px;
+            max-width: 80%;
+        }
+        .close-btn {
+            position: absolute;
+            top: 5px;
+            right: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            background: #f538b9;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 50%;
+        }
+        @media (max-width: 600px) {
+            .popup img {
+                width: 150px;
+            }
+        }
+</style>
 
 <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <img src="./logo.png" alt="TBCPL Logo" class="loading-logo">
+        <div class="loading-text">WELCOME BACK</div>
+    </div>
 
-   <!-- Controls Section -->
-   <div class="controls">
-      <button id="disable-emojis" class="control-btn">Disable Emojis</button>
-      <button id="toggle-audio" class="control-btn">Disable Audio</button>
-      <input type="range" id="volume-slider" min="0" max="100" value="100">
-   </div>
+    <!-- Star field removed - replaced by particles.js -->
+    <div class="container">
+        <h1>The Best Couch Potato List!</h1>
+        <p><span class="blanka" style="font-family: Blanka, sans-serif"><strong><u>Please click and download 
+            <a href="https://brave.com/" class="gold-text" style="text-decoration: underline;">
+              <img src="./assets/brave.png" alt="BRAVE Browser" style="height: 24px; vertical-align: middle;">
+            </a>
+             OR use this AdBlocker 
+            <a href="https://ublockorigin.com/" class="gold-text" style="text-decoration: underline;">
+              <img src="./assets/ublock.png" alt="Ad Blocker" style="height: 24px; vertical-align: middle;">
+            </a>
+             BEFORE clicking on one of the links below (Otherwise you will see ads/popups!)</u></strong></span></p>
 
-   <div class="container">
-      <h1>The Best Couch Potato List!</h1>
-      <p><span style="font-family: Arial, sans-serif"><strong><u>Please click and download
-                  <a href="https://brave.com/" class="gold-text" style="text-decoration: underline;">
-                     <img src="https://i.imghippo.com/files/S2UB31723335663.png" alt="BRAVE Browser" style="height: 24px; vertical-align: middle;">
-                  </a>
-                  OR use this AdBlocker
-                  <a href="https://ublockorigin.com/" class="gold-text" style="text-decoration: underline;">
-                     <img src="https://i.imghippo.com/files/97UKj1723335831.png" alt="Ad Blocker" style="height: 24px; vertical-align: middle;">
-                  </a>
-                  BEFORE clicking on one of the links below (Otherwise you will see ads/popups!)</u></strong></span></p>
+        <p style="font-family: Arial, sans-serif;">
+            <span class="blanka">
+    Our Support DISCORD SRV (Ask Any Queries or Suggestions)
+    </span>
+            <span class="blanka" style="font-size: 20px; font-weight: bold; margin-right: 5px;">→</span>
+            <a href="https://discord.gg/Dsts8Y2jWz" target="_blank">
+                <img src="./assets/discord.png" alt="Discord" style="width: 36px; vertical-align: middle;">
+            </a>
+        </p>
 
-      <p style="font-family: Arial, sans-serif;">
-         Hey there! If you've got ideas or just want to hang out, come join us on our brand new Reddit page!
-         <span style="font-size: 20px; font-weight: bold; margin-right: 5px;">→</span>
-         <a href="https://www.reddit.com/r/TBCPL/">
-            <img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" style="width: 36px; vertical-align: middle;">
-         </a>
-      </p>
 
-      <div id="qrCode" style="display:none; text-align: center; margin-top: 5px;">
-         <img src="https://i.imghippo.com/files/0w6FH1724939630.jpg" alt="QR Code" style="width: 180px;">
-      </div>
+        <p style="font-family: Arial, sans-serif;">
+            <span class="blanka">
+        Hey there! If you've got ideas or just want to hang out, come join the Reddit page!
+    </span>
+            <span style="font-size: 20px; font-weight: bold; margin-right: 5px;">→</span>
+            <a href="https://www.reddit.com/r/TBCPL/" target="_blank">
+                <img src="./assets/reddit.png" alt="Reddit" style="width: 36px; vertical-align: middle;">
+            </a>
+            <img src="./assets/qrcode.png" alt="QR Code" style="width: 36px; vertical-align: middle; cursor: pointer;" onclick="openPopup()">
+        </p>
 
-      <!-- Movies & Shows Section (Fmovies, Movies7, Ect. logos) -->
-      <div class="section">
-         <p class="section-header">Movies & Shows</p>
+        <!-- Popup -->
+        <div id="qrPopup" class="popup">
+            <div class="popup-content">
+                <button class="close-btn" onclick="closePopup()">×</button>
+                <img src="./assets/qrcode.png" alt="QR Code">
+            </div>
+        </div>
 
-         <!-- Entry for VidBinge -->
-         <div class="icon-link">
-            <a href="https://www.vidbinge.com/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/FtAgO1725000848.png" alt="VidBinge Logo" class="icon">
-            </a>
-         </div>
-         
-    <!-- Entry for NovaFork -->
-         <div class="icon-link">
-            <a href="https://novafork.com/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/KWLhV1726624485.png" alt="Novafork Logo" class="icon">
-            </a>
-         </div>
+        <script>
+            function openPopup() {
+                document.getElementById('qrPopup').style.display = 'flex';
+            }
+        
+            function closePopup() {
+                document.getElementById('qrPopup').style.display = 'none';
+            }
 
-          <!-- Entry for PopcornMovies -->
-         <div class="icon-link">
-            <a href="https://www.popcornmovies.to/home" class="link" target="_blank">
-               <img src="https://www.popcornmovies.to/static/img/logo-1723617006.png" alt="PopcornMovies Logo" class="icon">
-            </a>
-         </div>
+            // Loading Screen Control
+            window.addEventListener('load', function() {
+                const loadingScreen = document.getElementById('loadingScreen');
+                
+                // Wait for 2.5 seconds to show the animation
+                setTimeout(function() {
+                    loadingScreen.classList.add('fade-out');
+                    
+                    // Remove from DOM after fade completes
+                    setTimeout(function() {
+                        loadingScreen.style.display = 'none';
+                        // Initialize scroll animations after loading on desktop only
+                        if (window.innerWidth > 600) {
+                            initializeScrollAnimations();
+                        }
+                    }, 300);
+                }, 1000);
+            });
 
-         <!-- Entry for braflix.video -->
-         <div class="icon-link">
-            <a href="https://www.braflix.st/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/yZkEt1723286372.png" alt="BFLIX.SX Logo" class="icon">
-            </a>
-         </div>
-         
-              <!-- Entry for Binged -->
-         <div class="icon-link">
-            <a href="https://binged.live/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/6DKFj1724761091.png" alt="Binged Logo" class="icon">
-            </a>
-         </div>
+            // Scroll Animation System
+            function initializeScrollAnimations() {
+                // Check if user prefers reduced motion
+                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    return;
+                }
 
-         <!-- Entry for rivestream.live -->
-         <div class="icon-link">
-            <a href="https://rivestream.live/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/HdLW81723624024.png" alt="RiveStream.live Logo" class="icon">
-            </a>
-         </div>
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
 
-         <!-- Entry for Fmovies -->
-         <div class="icon-link">
-            <a href="https://fmovies-hd.to/home/" class="link" target="_blank">
-               <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/FMovies_Logo.png/800px-FMovies_Logo.png?20180712092753" alt="Fmovies Logo" class="icon">
-            </a>
-         </div>
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.animationPlayState = 'running';
+                        }
+                    });
+                }, observerOptions);
 
-         <!-- Entry for FlixWave -->
-         <div class="icon-link">
-            <a href="https://flixwave.watch/home/" class="link" target="_blank">
-               <img src="https://flixwave.watch/images/logo.png" alt="Flixwave Logo" class="icon">
-            </a>
-         </div>
+                // Observe sections for scroll animations
+                document.querySelectorAll('.section').forEach(section => {
+                    section.style.animationPlayState = 'paused';
+                    observer.observe(section);
+                });
 
-         <!-- Entry for bflix.sh -->
-         <div class="icon-link">
-            <a href="https://bflix.sh/home/" class="link" target="_blank">
-               <img src="https://bflix.sh/images/logo.png" alt="Bflix Logo" class="icon">
-            </a>
-         </div>
+                // Add subtle parallax effect to star field (desktop only)
+                const isMobile = window.innerWidth <= 600;
+                if (!isMobile) {
+                    let ticking = false;
+                    
+                    window.addEventListener('scroll', () => {
+                        if (!ticking) {
+                            requestAnimationFrame(() => {
+                                const scrolled = window.pageYOffset;
+                                const parallax = document.querySelector('.star-field');
+                                if (parallax) {
+                                    parallax.style.transform = `translateY(${scrolled * 0.3}px)`;
+                                }
+                                ticking = false;
+                            });
+                            ticking = true;
+                        }
+                    }, { passive: true });
+                }
+            }
 
-         <!-- Entry for faragski -->
-         <div class="icon-link">
-            <a href="https://faragski.com/" class="link" target="_blank">
-               <img src="https://faragski.com/assets/embed-logo.png" alt="Faragski Logo" class="icon">
-            </a>
-         </div>
+            // Close popup on outside click
+            window.addEventListener('click', function(event) {
+                const popup = document.getElementById('qrPopup');
+                if (event.target === popup) {
+                    closePopup();
+                }
+            }, { passive: true });
+        </script>
 
-         <!-- Entry for autoembed -->
-         <div class="icon-link">
-            <a href="https://watch.autoembed.cc/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/KIDcO1724709727.png" alt="autoembed Logo" class="icon">
-            </a>
-         </div>
 
-         <!-- Entry for cinebook -->
-         <div class="icon-link">
-            <a href="https://www.cinebook.xyz/" class="link" target="_blank">
-               <img src="https://www.cinebook.xyz/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-white.00d35c63.png&w=256&q=75" alt="cinebook Logo" class="icon">
-            </a>
-         </div>
+        </style>
+        </head>
 
-         <!-- Entry for Hydra -->
-         <div class="icon-link">
-            <a href="https://hydrahd.com/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/UnF971724715842.png" alt="Hydra Logo" class="icon">
-            </a>
-         </div>
-      </div>
-      <!-- End of Movies & Shows Section -->
-      <!-- Anime Section (icons with logos) -->
-      <div class="section">
-         <p class="section-header">Anime</p>
-         <!-- Entry for Hianime -->
-         <div class="icon-link">
-            <a href="https://hianime.to/home" class="link" target="_blank">
-               <img src="https://hianime.to/images/logo.png?v=0.1" alt="HiAnime Logo" class="icon">
-            </a>
-         </div>
+        <body>
 
-         <!-- Entry for Aniwave -->
-         <div class="icon-link">
-            <a href="https://aniwave.se/home-anime" class="link" target="_blank">
-               <img src="https://aniwave.se/assets/img/logo3.png" alt="Aniwave Logo" class="icon">
-            </a>
-         </div>
+            <!-- Movies & Shows Section -->
+            <div class="section">
+                <h2 class="section-header">Movies & Shows</h2>
+                <div class="icon-link">
+                    <a href="https://www.1shows.ru/" target="_blank">
+                        <img src="./logo/movies_shows/1shows.png" alt="1Shows Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://flickystream.net/" target="_blank">
+                        <img src="./logo/movies_shows/flickystream.png" alt="FlickyStream Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.rgshows.me/" target="_blank">
+                        <img src="./logo/movies_shows/rgshows.png" alt="RgShows Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://vidjoy.pro/" target="_blank">
+                        <img src="./logo/movies_shows/vidjoy.png" alt="Vidjoy Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://rivestream.org/" target="_blank">
+                        <img src="./logo/movies_shows/rivestream.png" alt="RiveStream Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://watch.spencerdevs.xyz/" target="_blank">
+                        <img src="./logo/movies_shows/spenflix.png" alt="Spenflix Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://myflixerz.to/" target="_blank"> <!--THEY GOT BIG STORAGE OF CONTENT ALMOST 50K MOVIES AND 30K TVSHOWS-->
+                        <img src="./logo/movies_shows/myflixerz.png" alt="myflixerz Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://netnaija.video/" target="_blank"> <!--A DESERVERED SEAT FOR THIS SITE THEY GOT BIG VARIETY-->
+                        <img src="./logo/movies_shows/moviebox.png" alt="moviebox Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.cineby.app/" target="_blank">
+                        <img src="./logo/movies_shows/cineby.png" alt="Cineby Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://filmcave.net/" target="_blank">
+                        <img src="./logo/movies_shows/filmcave.png" alt="FilmCave Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://fmovies-hd.to/home/" target="_blank"> <!--COMEBACK AS PEOPLE DEMANDED-->
+                        <img src="./logo/movies_shows/fmovies.png" alt="fmovies Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://cinemadeck.com/" target="_blank">
+                        <img src="./logo/movies_shows/cinemadeck.png" alt="CinemaDeck Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://vexo.to/" target="_blank">
+                        <img src="./logo/movies_shows/vexo.png" alt="vexo Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://xprime.tv/" target="_blank">
+                        <img src="./logo/movies_shows/xprime.png" alt="Xprime Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://hexa.watch/" target="_blank">
+                        <img src="./logo/movies_shows/hexa.png" alt="Hexa Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://smashystream.xyz/" target="_blank">
+                        <img src="./logo/movies_shows/smashystream.png" alt="smashystream Logo" class="icon">
+                    </a>
+                </div>
+                <!--
+                <div class="icon-link"> //REQUIRES GOOGLE LOGIN TO PROCEED FURTHER
+                    <a href="https://net2025.cc/" target="_blank">
+                        <img src="./logo/movies_shows/netmirror.png" alt="netmirror Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <div class="icon-link">
+                    <a href="https://lordflix.cc" target="_blank">
+                        <img src="./logo/movies_shows/lordflix.png" alt="lordflix Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://pstream.mov/" target="_blank">
+                        <img src="./logo/movies_shows/pstream.png" alt="P-Stream Logo" class="icon">
+                    </a>
+                </div>
+                <!--
+                <div class="icon-link"> //LESS VARIETY FOR ENGLISH DUBBED CONTENT
+                    <a href="https://www.5movierulz.poker/" target="_blank">
+                        <img src="./logo/movies_shows/5movierulz.png" alt="5movierulz Logo" class="icon">
+                    </a>
+                </div
+                -->
+                <!-- WE ALREADY HAVE FLICKYSTREAM BOTH OF THEM GOT SAME SOURCE AND EVEN SAME OWNER
+                <div class="icon-link">
+                    <a href="https://cinemora.ru/" target="_blank">
+                        <img src="./logo/movies_shows/cinemora.png" alt="cinemora Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <div class="icon-link">
+                    <a href="https://nepu.to/" target="_blank">
+                        <img src="./logo/movies_shows/nepu.png" alt="Nepu Logo" class="icon">
+                    </a>
+                </div> 
+                <!-- ITS BEEN 4 MONTHS SINCE THE OWNER ABANDONDED THIS PROJECT, NOW NOTHING WORKS ANIME, MANGA, MOVIES, TV SHOWS NOTHING WORKS , only the external embeds api works
+                 I'll add it back once i confirmed the bugs has been fixed, CUZ THE UI OF THIS SITE CRAZY good
+                <div class="icon-link">
+                    <a href="https://freek.to/" target="_blank">
+                        <img src="./logo/movies_shows/freek.png" alt="Freek Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <!-- I SAW THE MOBILE VIEW OF THE SITE ITS VERY CONFUSING UI , BAD IN SCALING, AND AVG PERSON MIGHT GET CONFUSED HOW TO USE IT
+                <div class="icon-link">
+                    <a href="https://nunflix.org/" target="_blank">
+                        <img src="./logo/movies_shows/nunflix.png" alt="nunflix Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <div class="icon-link">
+                    <a href="https://willow.arlen.icu/" target="_blank">
+                        <img src="./logo/movies_shows/willow.png" alt="willow Logo" class="icon">
+                    </a>
+                </div>
+            </div>
 
-         <!-- Entry for Aniwatch -->
-         <div class="icon-link">
-            <a href="https://aniwatchtv.to/home" class="link" target="_blank">
-               <img src="https://aniwatchtv.to/images/logo.png" alt="Aniwatch Logo" class="icon">
-            </a>
-         </div>
+            <!-- Anime Section -->
+            <div class="section">
+                <h2 class="section-header">Anime</h2>
+                <div class="icon-link">
+                    <a href="https://www.miruro.to" target="_blank">
+                        <img src="./logo/anime/miruro.png" alt="Miruro Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://tanime.tv/home" target="_blank">
+                        <img src="./logo/anime/tanime.png" alt="TAnime Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://hianime.to/home" target="_blank">
+                        <img src="./logo/anime/hianime.png" alt="HiAnime Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.enma.lol" target="_blank">
+                        <img src="./logo/anime/enma.png" alt="Enma Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://animetsu.cc" target="_blank">
+                        <img src="./logo/anime/animetsu.png" alt="animetsu Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://aniwatchtv.to/home" target="_blank">
+                        <img src="./logo/anime/aniwatch.png" alt="Aniwatch Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://kaido.to/home" target="_blank">
+                        <img src="./logo/anime/kaido.png" alt="Kaido  Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://anicrush.to/home" target="_blank">
+                        <img src="./logo/anime/anicrush.png" alt="Anicrush Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://kaa.mx/" target="_blank">
+                        <img src="./logo/anime/kickassanime.png" alt="kickassanime Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://animekai.to/home" target="_blank">
+                        <img src="./logo/anime/animekai.png" alt="AnimeKai Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://animez.org/" target="_blank">
+                        <img src="./logo/anime/animez.png" alt="AnimeZ Logo" class="icon">
+                    </a>
+                </div>
+            </div>
 
-         <!-- Entry for Animetsu -->
-         <div class="icon-link">
-            <a href="https://animetsu.cc/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/Ku7B41723286338.png" alt="Animetsu Logo" class="icon">
-            </a>
-         </div>
+            <!-- Manga Section -->
+            <div class="section">
+                <h2 class="section-header">Manga</h2>
+                <div class="icon-link">
+                    <a href="https://mangadex.org/" target="_blank">
+                        <img src="./logo/manga/mangadex.png" alt="MangaDex Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://comick.io/home2" target="_blank">
+                        <img src="./logo/manga/comick.png" alt="Comick Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangareader.to/home" target="_blank">
+                        <img src="./logo/manga/mangareader.png" alt="MangaReader Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://bato.to/" target="_blank">
+                        <img src="./logo/manga/bato.png" alt="bato Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangago.me/" target="_blank">
+                        <img src="./logo/manga/mangago.png" alt="mangago Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangafire.to/home" target="_blank">
+                        <img src="./logo/manga/mangafire.png" alt="mangafires Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://allmanga.to/manga?cty=ALL" target="_blank">
+                        <img src="./logo/manga/allmanga.png" alt="AllManga Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangakakalot.com/" target="_blank">
+                        <img src="./logo/manga/mangakakalot.png" alt="MangaKakalot Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://asuracomic.net/" target="_blank">
+                        <img src="./logo/manga/asuracomic.png" alt="Asuracomic Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangahub.io/" target="_blank">
+                        <img src="./logo/manga/mangahub.png" alt="MangaHub Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangapark.io/" target="_blank">
+                        <img src="./logo/manga/mangapark.png" alt="MangaPark Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://weebcentral.com/" target="_blank">
+                        <img src="./logo/manga/weebcentral.png" alt="WeebCentral Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://mangakatana.com/" target="_blank">
+                        <img src="./logo/manga/mangakatana.png" alt="MangaKatana Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://vexo.to/search?tab=manga" target="_blank">
+                        <img src="./logo/movies_shows/vexo.png" alt="vexo Logo" class="icon">
+                    </a>
+                </div>
+            </div>
 
-        <!-- Entry for Kaido -->
-         <div class="icon-link">
-            <a href="https://kaido.to/home" class="link" target="_blank">
-               <img src="https://kaido.to/images/logo.png" alt="Kaido  Logo" class="icon">
-            </a>
-         </div>
-         
-         <!-- Entry for Anicrush -->
-         <div class="icon-link">
-            <a href="https://anicrush.to/home" class="link" target="_blank">
-               <img src="https://anicrush.to/images/logo.png" alt="Anicrush Logo" class="icon">
-            </a>
-         </div>
+            <!-- Live TV Section -->
+            <div class="section">
+                <h2 class="section-header">Live-Tv</h2>
+                <div class="icon-link">
+                    <a href="https://thetvapp.to" target="_blank">
+                        <img src="./logo/livetv/tvappto.png" alt="TheTvApp Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://tv247.us/all-channels/" target="_blank">
+                        <img src="./logo/livetv/tv247.png" alt="TV247 Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://dlhd.click/" target="_blank">
+                        <img src="./logo/livetv/thedaddy.png" alt="thedaddy Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://ntvstream.cx/" target="_blank">
+                        <img src="./logo/livetv/ntvstream.png" alt="ntvstream Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://publiciptv.com/" target="_blank">
+                        <img src="./logo/livetv/publiciptv.png" alt="PublicIPTV Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://en12.sportplus.live/" target="_blank">
+                        <img src="https://cdn.apigodata.com/sp-imgs/logo.svg" alt="Sport+" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://the.streameast.app/v86" target="_blank">
+                        <img src="./logo/livetv/streameast.png" alt="StreamEast" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://v2.sportsurge.net/" target="_blank">
+                        <img src="./logo/livetv/streamsurge.png" alt="sportsurge Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://tv.garden/" target="_blank">
+                        <img src="./logo/livetv/tvgarden.png" alt="TV Garden Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="http://totv.org/tv/usa/" target="_blank">
+                        <img src="./logo/livetv/totv.png" alt="TOTV Logo" class="icon">
+                    </a>
+                </div>
+                <!-- ITS USING STREAMED.SU API THAT SITE IS ALREADY LISTED ABOVE
+                <div class="icon-link">
+                    <a href="https://rivestream.org/livesports/" target="_blank">
+                        <img src="./logo/movies_shows/rivestream.png" alt="RiveStream Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <div class="icon-link">
+                    <a href="https://www.1shows.ru/livetv" target="_blank">
+                        <img src="./logo/movies_shows/1shows.png" alt="RiveStream Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://globetv.app/" target="_blank">
+                        <img src="./logo/livetv/globetv.png" alt="globetv Logo" class="icon">
+                    </a>
+                </div>
+            </div>
 
-         <!-- Entry for RiveKun -->
-         <div class="icon-link">
-            <a href="https://rivekun.rivestream.live/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/vXOCc1724998473.png" alt="RiveKun Logo" class="icon">
-            </a>
-         </div>
+            <!-- PAID Movies & Shows Section -->
+            <div class="section">
+                <h2 class="section-header">Paid-Movies & Shows</h2>
+                <div class="icon-link">
+                    <a href="https://www.disneyplus.com/identity/login/" target="_blank">
+                        <img src="./logo/paid_apps/disney+.png" alt="Disney+ Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.shudder.com/" target="_blank">
+                        <img src="./logo/paid_apps/shudder.png" alt="Shudder Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://auth.hulu.com/web/login/" target="_blank">
+                        <img src="./logo/paid_apps/hulu.png" alt="HULU Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.netflix.com/" target="_blank">
+                        <img src="./logo/paid_apps/netflix.png" alt="Netflix Logo" class="icon">
+                    </a>
+                </div>
+                <!-- no need for this now too 
+                <div class="icon-link">
+                    <a href="https://www.hotstar.com/" target="_blank">
+                        <img src="./logo/paid_apps/hotstar.png" alt="Hotstar Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.sonyliv.com/" target="_blank">
+                        <img src="./logo/paid_apps/sonyliv.png" alt="sonyliv Logo" class="icon">
+                    </a>
+                </div>
+                -->
+                <div class="icon-link">
+                    <a href="https://www.viki.com/" target="_blank">
+                        <img src="./logo/paid_apps/viki.png" alt="viki Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.max.com/" target="_blank">
+                        <img src="https://www.hbomax.com/img/hbomax/logo_nav_bar.png" alt="MAX Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://tv.apple.com/" target="_blank">
+                        <img src="./logo/paid_apps/appletv.png" alt="AppleTv+ Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.amazon.com/gp/video/collection/IncludedwithPrime" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg" alt="AmazonPrime Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.paramountplus.com/account/signin/" target="_blank">
+                        <img src="https://wwwimage-us.pplusstatic.com/base/files/cbs_page_attribute/pplus_logo_white.svg?v=1.0" alt="Paramount+ Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://sso-v2.crunchyroll.com/login" target="_blank">
+                        <img src="./logo/paid_apps/cruncyroll.png" alt="CrunchyRoll Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.mgmplus.com/" target="_blank">
+                        <img src="./logo/paid_apps/mgm+.png" alt="MGM+ Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.peacocktv.com/start" target="_blank">
+                        <img src="./logo/paid_apps/Peacock.png" alt="Peacock Logo" class="icon">
+                    </a>
+                </div>
+                <div class="icon-link">
+                    <a href="https://www.amcplus.com/login" target="_blank">
+                        <img src="./logo/paid_apps/amc+.png" alt="AMC+ Logo" class="icon">
+                    </a>
+                </div>
+                <!-- NO NEED FOR THIS NOW
+                <div class="icon-link">
+                    <a href="https://www.zee5.com/" target="_blank">
+                        <img src="./logo/paid_apps/zee5.png" alt="zee5 Logo" class="icon">
+                    </a>
+                </div>
+                -->
+            </div>
+            <p class="footer-text">
+                <a href="https://discord.gg/Dsts8Y2jWz" target="_blank" rel="noopener noreferrer" style="color: #ff69b4; text-decoration: none;">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </p>
+            <p class="footer-text">
+                <a href="https://github.com/N3rdmade/TBCPL/" target="_blank" rel="noopener noreferrer" style="color: #ff69b4; text-decoration: none;">
+                    <i class="fab fa-github"></i>
+                </a>
+            </p>
+            <p class="footer-text">
+                <a href="./site-request.html" style="color: #ff69b4; text-decoration: none;">
+                    <span>REQUEST SITE</span>
+                    <i class="fab fa-plus"></i>
+                </a>
+            </p>
+            <p class="footer-text">Thrown Together By Hellhorde</p>
+            <p class="footer-text">(Share responsibly)</p>
+            <p class="footer-text">Disclosure: I do not own or host any of the content from these sites. This page simply provides links. None of the content is hosted or contained on this page; it serves purely as a text-based reference.</p>
+    </div>
 
-         <!-- Entry for kickassanime.am -->
-         <div class="icon-link">
-            <a href="https://kickassanime.am/anime" class="link" target="_blank">
-               <img src="https://kickassanime.am/img/logo.png?v=1.0" alt="Zorox Logo" class="icon">
-            </a>
-         </div>
+    <p class="footer-text">
+        &copy; 2024 TBCPL. All rights reserved.
+        <a href="dmca.html" class="footer-button">Go to DMCA Page</a>
+    </p>
+    
+    <!-- No particles div in HTML - created by JavaScript -->
+    </body>
+    <!-- Particles.js Library and Simple Setup -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/particles-simple.js"></script>
+    <script src="js/mouse-effects.js" defer></script>
+    
+    <!-- Other Deferred scripts -->
+    <script disable-devtool-auto src='https://cdn.jsdelivr.net/npm/disable-devtool'></script>
+    <script src="js/nocheats.js" defer></script>
+    <script src="js/smoothscroll.js" defer></script>
 
-         <!-- Entry for GoGoAnime -->
-         <div class="icon-link">
-            <a href="https://gogoanime3.co/" class="link" target="_blank">
-               <img src="https://gogoanime3.co/img/icon/logo.png" alt="GoGoAnime Logo" class="icon">
-            </a>
-         </div>
-         <!-- End of Anime Section -->
-         <!-- Manga Section (icons with logos) -->
-         <p class="section-header">Manga</p>
-         <!-- Entry for MangaDex -->
-         <div class="icon-link">
-            <a href="https://mangadex.org/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/jxl7y1724993726.png" alt="MangaDex Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for Comick -->
-         <div class="icon-link">
-            <a href="https://comick.io/home2" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/q0sjq1724994374.png" alt="Comick Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for MangaReader -->
-         <div class="icon-link">
-            <a href="https://mangareader.to/home" class="link" target="_blank">
-               <img src="https://mangareader.to/images/logo.png" alt="MangaReader Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for agscomics -->
-         <div class="icon-link">
-            <a href="https://agscomics.com/" class="link" target="_blank">
-               <img src="https://agscomics.com/wp-content/uploads/2023/11/Aniglis-Logo75x75.png" alt="agscomics Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for mangafire -->
-         <div class="icon-link">
-            <a href="https://mangafire.to/home" class="link" target="_blank">
-               <img src="https://mangafire.to/assets/sites/mangafire/logo.png?v3" alt="mangafires Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for AllManga -->
-         <div class="icon-link">
-            <a href="https://allmanga.to/manga?cty=ALL" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/3p7jx1724994756.png" alt="AllManga Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for MangaKakalot -->
-         <div class="icon-link">
-            <a href="https://mangakakalot.com/" class="link" target="_blank">
-               <img src="https://mangakakalot.com/themes/home/icons/logo.png" alt="MangaKakalot Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for Asuracomic -->
-         <div class="icon-link">
-            <a href="https://asuracomic.net/" class="link" target="_blank">
-               <img src="https://asuracomic.net/images/logo.webp" alt="Asuracomic Logo" class="icon">
-            </a>
-         </div>
-      </div>
-      <!-- End Of Manga -->
-
-      <!-- Live TV Section (icons with logos) -->
-      <div class="section">
-         <p class="section-header">LiveTv</p>
-         <!-- Entry for TheTvApp -->
-         <div class="icon-link">
-            <a href="https://thetvapp.to" class="link" target="_blank">
-               <img src="https://thetvapp.to/img/TheTVApp.svg" alt="TheTvApp Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for TV247 -->
-         <div class="icon-link">
-            <a href="https://tv247.us/all-channels/" class="link" target="_blank">
-               <img src="https://i2.wp.com/tv247.us/wp-content/uploads/2020/08/logo-1.png?fit=205%2C123&ssl=1" alt=" TV247 Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for BraflixLIVETV -->
-         <div class="icon-link">
-            <a href="https://www.braflix.st/livestream" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/q8Iul1723286479.png" alt="braflixLIVETV Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for USATVGO -->
-         <div class="icon-link">
-            <a href="https://usatvgo.live/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/oK56s1723286576.png" alt="USATVGO Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for Sport+ -->
-         <div class="icon-link">
-            <a href="https://en12.sportplus.live/" class="link" target="_blank">
-               <img src="https://cdn.apigodata.com/sp-imgs/logo.svg" alt="Sport+" class="icon">
-            </a>
-         </div>
-         <!-- Entry for StreamEast -->
-         <div class="icon-link">
-            <a href="https://v3.streameast.to/" class="link" target="_blank">
-               <img src="https://v3.streameast.to/images/logo.png" alt="StreamEast" class="icon">
-            </a>
-         </div>
-         <!-- Entry for sportsurge -->
-         <div class="icon-link">
-            <a href="https://v2.sportsurge.net/" class="link" target="_blank">
-               <img src="https://i.imghippo.com/files/j4ZZN1724656768.png" alt="sportsurge Logo" class="icon">
-            </a>
-         </div>
-      </div>
-      <!-- End of Live TV Section -->
-      <!-- PAID Movies & Shows Section -->
-      <div class="section">
-         <p class="section-header">Paid-Movies & Shows</p>
-         <!-- Entry for Disney+ -->
-         <div class="icon-link">
-            <a href="https://www.disneyplus.com/identity/login/" class="link" target="_blank">
-               <img src="https://lumiere-a.akamaihd.net/v1/images/dp2024_mainlogo_1c11458c.png?v=1.0" alt="Disney+ Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for HULU -->
-         <div class="icon-link">
-            <a href="https://auth.hulu.com/web/login/" class="link" target="_blank">
-               <img src="https://download.logo.wine/logo/Hulu/Hulu-Logo.wine.png?v=1.0" alt="HULU Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for NETFLIX -->
-         <div class="icon-link">
-            <a href="https://www.netflix.com/" class="link" target="_blank">
-               <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png?v=1.0" alt="Netflix Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for MAX-->
-         <div class="icon-link">
-            <a href="https://www.max.com/" class="link" target="_blank">
-               <img src="https://www.max.com/img/max-h-w-l.svg?v=1.0" alt="MAX Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for AppleTv+ -->
-         <div class="icon-link">
-            <a href="https://tv.apple.com/" class="link" target="_blank">
-               <img src="https://cdn2.steamgriddb.com/logo_thumb/e88b7ed1cb586cf4a763bb4eef4e07ac.png?v=1.0" alt="AppleTv+ Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for AmazonPrime -->
-         <div class="icon-link">
-            <a href="https://www.amazon.com/gp/video/collection/IncludedwithPrime" class="link" target="_blank">
-               <img src="https://1000logos.net/wp-content/uploads/2023/11/Amazon-Prime-Video-Logo.png?v=1.0" alt="AmazonPrime Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for Paramount+ -->
-         <div class="icon-link">
-            <a href="https://www.paramountplus.com/account/signin/" class="link" target="_blank">
-               <img src="https://wwwimage-us.pplusstatic.com/base/files/cbs_page_attribute/pplus_logo_white.svg?v=1.0" alt="Paramount+ Logo" class="icon">
-            </a>
-         </div>
-         <!-- Entry for CrunchyRoll -->
-         <div class="icon-link">
-            <a href="https://sso-v2.crunchyroll.com/login" class="link" target="_blank">
-               <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Crunchyroll.svg/1024px-Crunchyroll.svg.png?v=1.0" alt="CrunchyRoll Logo" class="icon">
-            </a>
-         </div>
-      </div>
-      <!-- End of Movies & Shows Section -->
-      <p class="footer-text">Thrown Together By Hellhorde</p>
-      <p class="footer-text">(Share responsibly)</p>
-      <p class="footer-text">ENJOY!</p>
-      <p class="footer-text">Disclosure: I do not own or host any of the content from these sites. This page simply provides links. None of the content is hosted or contained on this page; it serves purely as a text-based reference.</p>
-   </div>
-   <!-- Floating Halloween HallowMojis -->
-   <div class="hallowmoji">
-      🎃
-      <div class="inner">🎃</div>
-   </div>
-   <div class="hallowmoji">
-      🧟‍♂️
-      <div class="inner">🧟‍♂️</div>
-   </div>
-   <div class="hallowmoji">
-      👻
-      <div class="inner">👻</div>
-   </div>
-   <div class="hallowmoji">
-      🕸️
-      <div class="inner">🕸️</div>
-   </div>
-   <div class="hallowmoji">
-      🕷️
-      <div class="inner">🕷️</div>
-   </div>
-   <div class="hallowmoji">
-      🧙‍♀️
-      <div class="inner">🧙‍♀️</div>
-   </div>
-   <div class="hallowmoji">
-      💀
-      <div class="inner">💀</div>
-   </div>
-   <div class="hallowmoji">
-      🧛‍♂️
-      <div class="inner">🧛‍♂️</div>
-   </div>
-   <div class="hallowmoji">
-      🍬
-      <div class="inner">🍬</div>
-   </div>
-   <div class="hallowmoji">
-      🦇
-      <div class="inner">🦇</div>
-   </div>
-   <div class="hallowmoji">
-      🧛‍♀️
-      <div class="inner">🧛‍♀️</div>
-   </div>
-   <div class="hallowmoji">
-      🍭
-      <div class="inner">🍭</div>
-   </div>
-   <div class="hallowmoji">
-      👀
-      <div class="inner">👀</div>
-   </div>
-   <div class="hallowmoji">
-      🧟‍♀️
-      <div class="inner">🧟‍♀️</div>
-   </div>
-   <div class="hallowmoji">
-      🦉
-      <div class="inner">🦉</div>
-   </div>
-   <div class="hallowmoji">
-      🧙‍♂️
-      <div class="inner">🧙‍♂️</div>
-   </div>
-    <div class="hallowmoji">
-      🕯️
-      <div class="inner">🕯️</div>
-   </div>
-
-   <script src="js/Controls.js"></script>
-
-   <script src="js/smoothscroll.js"></script>
-   <script src="https://cdn.jsdelivr.net/npm/pace-js@latest/pace.min.js"></script>
-   <script>
-      if ('serviceWorker' in navigator) {
-         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/service-worker.js')
-               .then((registration) => {
-                  console.log('Service Worker registered with scope:', registration.scope);
-               }, (err) => {
-                  console.log('Service Worker registration failed:', err);
-               });
-         });
-      }
-   </script>
-   <p class="footer-text">
-      &copy; 2024 TBCPL. All rights reserved.
-      <a href="dmca.html" class="footer-button">Go to DMCA Page</a>
-   </p>
-
-</body>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TD8F20DS4V"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-TD8F20DS4V');
+    </script>
 
 </html>
